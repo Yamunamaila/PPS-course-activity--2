@@ -1,0 +1,14 @@
+#include <stdio.h>
+int main()
+{
+    int A, B, C, D, E, F, G;
+    int result1, result2;
+    printf("Enter values of A, B, C, D, E, F, G: ");
+    scanf("%d %d %d %d %d %d %d",
+          &A, &B, &C, &D, &E, &F, &G);
+    result1 = A + B * C + (D * E) + F * G;
+    result2 = A / B * C - B + A * D / 3;
+    printf("Expression a = %d\n", result1);
+    printf("Expression b = %d\n", result2);
+    return 0;
+}
